@@ -3,13 +3,13 @@ Aplicaciones Móviles | Kotlin + Jetpack Compose + Clean Architecture
 
 ## 📌 Objetivo de la actividad
 
-Crear un proyecto Android utilizando **Android Studio**, **Kotlin** y **Jetpack Compose**, organizado con una estructura básica de **Arquitectura Limpia (Clean Architecture)**, ejecutar la primera pantalla y conectar el proyecto con **GitHub** para control de versiones.
+Crear un proyecto Android "ListaDeTareas" utilizando **Android Studio**, **Kotlin** y **Jetpack Compose**, organizado con una estructura básica de **Arquitectura Limpia (Clean Architecture)**, ejecutar la primera pantalla y conectar el proyecto con **GitHub** para control de versiones.
 
 ---
 
 ## 🎯 Propósito del proyecto
 
-Desarrollar la aplicación **Lista de Tareas**, la cual servirá como base para las siguientes prácticas del curso.
+Desarrollar la aplicación **ListaDeTareas**, la cual servirá como base para las siguientes prácticas del curso.
 
 En esta actividad se realizará:
 
@@ -20,7 +20,6 @@ En esta actividad se realizará:
 - Ejecución en emulador o dispositivo físico
 - Inicialización de repositorio Git
 - Conexión con GitHub
-- Primer commit del proyecto
 
 ---
 
@@ -38,22 +37,39 @@ En esta actividad se realizará:
 ## 🧱 Arquitectura utilizada
 
 Se utilizará una estructura básica basada en **Clean Architecture**:
-com.ejemplo.listatareas
-│
+com.apellido.listatareas
+```
+.
 ├── data
-│ └── repository
+│   └── repository
+│       └── TaskRepositoryImpl
+│
+├── AppDatabase.kt
+├── TaskDao.kt
+├── TaskEntity.kt
+├── TaskRepository.kt
+├── TaskViewModel.kt
 │
 ├── domain
-│ └── model
-│ └── usecase
+│   └── Task
 │
 ├── ui
-│ └── screen
-│ └── components
-│ └── theme
+│   ├── components
+│   │   ├── BottomNavigationBar.kt
+│   │   └── DrawerContent.kt
+│   │
+│   ├── theme
+│   │   ├── Color.kt
+│   │   ├── Theme.kt
+│   │   └── Type.kt
+│   │
+│   ├── TaskListScreen.kt
+│   ├── AddTaskScreen.kt
+│   ├── SplashScreen.kt
+│   └── TaskApp.kt
 │
 └── MainActivity.kt
-
+```
 Descripción:
 
 | Paquete | Descripción |
@@ -85,7 +101,7 @@ Use Jetpack Compose: ✔
 
 ## ⚙️ Paso 2 – Crear paquetes de arquitectura limpia
 
-Dentro de `java/com.ues.listatareas`
+Dentro de `java/com.apellido.listatareas`
 
 Crear:
 data
